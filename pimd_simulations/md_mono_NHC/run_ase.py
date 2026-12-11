@@ -36,7 +36,7 @@ dyn = NoseHooverChainNVT(
     loginterval=20
 )
 
-# We also want to save the positions of all atoms after every 100th time step.
+# We also want to save the positions of all atoms after every 20th time step.
 traj = Trajectory('moldyn.traj', 'w', atoms)
 dyn.attach(traj.write, interval=20)
 

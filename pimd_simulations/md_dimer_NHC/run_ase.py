@@ -10,6 +10,17 @@ from nequip.ase import NequIPCalculator
 
 atoms = i.read('init.xyz')
 
+masses = atoms.get_masses()
+
+symbols = atoms.get_chemical_symbols()
+
+for i, symbol in enumerate(symbols):
+    if symbol == 'He':
+        masses[i] = 3.01603  # 3He
+
+atoms.set_masses(masses)
+print(atoms.get_masses())
+
 calc = NequIPCalculator.from_compiled_model(
     compile_path="gpumodel.nequip.pt2",
     device="cuda",  # "cuda" for GPUs, etc

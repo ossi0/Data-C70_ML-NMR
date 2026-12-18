@@ -95,7 +95,7 @@ ORCA `**TightSCF**` criteria used:
   - [opt.inp](./cluster_1000_dimer/opt.inp): Orca input file
   - [coordinates.xyz](./cluster_1000_dimer/coordinates.xyz): Coordinate file in xyz format
 - **Additional scripts**:
-  - [mahti_orca.job](./cluster_1000_dimer/mahti_orca.job): Script to call ORCA DFT optimisation calculation in supercomputer Mahti ([https://www.mahti.csc.fi/public](https://www.mahti.csc.fi/public/)/)
+  - [mahti_orca.job](./cluster_1000_dimer/mahti_orca.job): Script to call ORCA DFT optimisation calculation in supercomputer Mahti ([https://data.csc.fi/h/mahti.html](https://data.csc.fi/h/mahti.html)/)
  
 ### Workflow of DFT calculations
 
@@ -105,7 +105,7 @@ ORCA `**TightSCF**` criteria used:
 - Note that the job script `mahti_orca.job` must always be configured according to the specific HPC cluster or environment in which it is intended to be used
 ---
 
-- **Computational Resource**: [CSC](https://csc.fi/) Supercomputer [MAHTI](https://www.mahti.csc.fi/public/)
+- **Computational Resource**: [CSC](https://csc.fi/) Supercomputer [MAHTI](https://data.csc.fi/h/mahti.html)
 
   
 - For details, please refer to the respective folders or contact the author via the provided email.

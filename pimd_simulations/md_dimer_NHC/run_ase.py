@@ -27,8 +27,6 @@ calc = NequIPCalculator.from_compiled_model(
 )
 
 atoms.set_calculator(calc)
-#atoms.calc = calc
-#atoms.set_calculator(calc)
 
 atoms.set_constraint(FixCom())
 MaxwellBoltzmannDistribution(atoms, temperature_K=300)

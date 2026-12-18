@@ -110,7 +110,7 @@ To start the calculation, all the necessary TURBOMOLE input files should be incl
   - [coord_ID.xyz](./cluster_0115007880/coord_0115007880.xyz): Coordinate file in xyz format
   - [auxbasis](./cluster_0115007880/auxbasis): Auxiliary basis set for RI approximation
   - mos: Turbomole input file containing the molecular orbitals.
-- **Computational Resources**: [CSC](https://csc.fi/) Supercomputers [PUHTI](https://www.puhti.csc.fi/public/) and [MAHTI](https://www.mahti.csc.fi/public/)
+- **Computational Resources**: [CSC](https://csc.fi/) Supercomputers [PUHTI](https://data.csc.fi/h/puhti.html) and [MAHTI](https://data.csc.fi/h/mahti.html)
 - The Turbomole calculations can be started in Puhti with the job script found [here](./cluster_1000/tm_puhti.job)
  
 ### Workflow of DFT calculations
@@ -122,7 +122,7 @@ To start the calculation, all the necessary TURBOMOLE input files should be incl
 - Note that the job script `tm_puhti.job` must always be configured according to the specific HPC cluster or environment in which it is intended to be used
 ---
 
-- **Computational Resource**: [CSC](https://csc.fi/) Supercomputers [PUHTI](https://www.puhti.csc.fi/public/) and [MAHTI](https://www.mahti.csc.fi/public/)
+- **Computational Resource**: [CSC](https://csc.fi/) Supercomputers [PUHTI](https://data.csc.fi/h/puhti.html) and [MAHTI](https://data.csc.fi/h/mahti.html)
 
   
 - For details, please refer to the respective folders or contact the author via the provided email.
